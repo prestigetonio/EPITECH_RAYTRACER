@@ -39,8 +39,6 @@ ambient = 0.4;
 point = ( { x = 400; y = 100; z = 500; }; );
 };
 
-<br>
-
 ou
 
 mkdir build && cd build
